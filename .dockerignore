@@ -1,0 +1,15 @@
+**/.git
+**/.vs
+**/bin
+**/obj
+**/node_modules
+**/.next
+docker-compose.yml
+Dockerfile
+.dockerignore
+README.md
+*.md
+frontend/node_modules
+frontend/.next
+frontend/.env.local
+frontend/.env*.local
